@@ -1,0 +1,39 @@
+body {
+    background: #f4f6f9;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.navbar {
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.card-custom {
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    border: none;
+    overflow: hidden;
+}
+
+.trip-img {
+    height: 260px;
+    object-fit: cover;
+}
+
+.auth-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, #11998e, #38ef7d);
+}
+
+.auth-card {
+    background: white;
+    border-radius: 20px;
+    padding: 35px;
+    box-shadow: 0 15px 45px rgba(0,0,0,0.25);
+}
+
+.btn-rounded {
+    border-radius: 25px;
+}
